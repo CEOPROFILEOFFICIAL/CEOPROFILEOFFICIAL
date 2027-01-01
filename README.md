@@ -12,6 +12,8 @@ Systems Programming · Cybersecurity · Data Structures & Algorithms
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-cmaworld.vercel.app-111827?style=for-the-badge)](https://cmaworld.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ch-m-ahmad-98756a383)
 [![GitHub](https://img.shields.io/badge/GitHub-CEOPROFILEOFFICIAL-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CEOPROFILEOFFICIAL)
+[![Instagram](https://img.shields.io/badge/Instagram-%40ceoprofileofficial-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ceoprofileofficial)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B92_326_1309696-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923261309696)
 
 🏆 **Campus Honor Roll — SGPA 3.89/4.00 (97.3%)**
 
@@ -88,6 +90,8 @@ I study Computer Science at **COMSATS University Islamabad, Abbottabad Campus** 
 | HTML & CSS | █████████████████░░░ **85%** |
 | Git & GitHub | ████████████████░░░░ **80%** |
 | Vercel & Supabase | ███████████████░░░░░ **75%** |
+| UI/UX Design | ███████████████░░░░░ **75%** |
+| React | ██████████████░░░░░░ **70%** |
 
 ---
 
@@ -105,5 +109,7 @@ I study Computer Science at **COMSATS University Islamabad, Abbottabad Campus** 
 - 🌐 **Portfolio:** [cmaworld.vercel.app](https://cmaworld.vercel.app)
 - 💼 **LinkedIn:** [Chaudhary Muhammad Ahmad](https://www.linkedin.com/in/ch-m-ahmad-98756a383)
 - 💻 **GitHub:** [@CEOPROFILEOFFICIAL](https://github.com/CEOPROFILEOFFICIAL)
+- 📸 **Instagram:** [@ceoprofileofficial](https://www.instagram.com/ceoprofileofficial)
+- 💬 **WhatsApp:** [+92 326 1309696](https://wa.me/923261309696)
 
 > ⭐ If a project here helps you learn something, consider giving it a star — and feel free to open an issue with ideas or feedback.
